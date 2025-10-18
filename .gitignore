@@ -1,0 +1,43 @@
+# ---> Go
+bin/
+vendor/
+*.exe
+*.test
+*.out
+
+# Go modules cache
+go.sum
+
+# Build outputs
+/build/
+*.log
+
+# ---> Docker
+# Ignore local volumes and database data
+data/
+*.pid
+*.seed
+*.bak
+
+# Ignore Docker Compose override files
+docker-compose.override.yml
+
+# ---> Environment files
+.env
+.env.local
+*.env
+
+# ---> IDEs and editors
+.vscode/
+.idea/
+*.iml
+
+# ---> macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---> Other temporary files
+*.swp
+*.tmp
+*.temp
